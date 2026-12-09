@@ -53,7 +53,7 @@ Power meters are placed:
 ---
 ## Calculation
 <img width="1600" height="1360" alt="WhatsApp Image 2026-09-07 at 12 09 42 PM" src="https://github.com/user-attachments/assets/bff4719d-7db8-4a60-b9e6-85405610325b" />
-
+ 
 ## Simulation
 Steps:
 1. Adjust output power to **0 dBm**.  
